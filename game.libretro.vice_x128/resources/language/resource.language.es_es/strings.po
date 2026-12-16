@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.vice\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-12-05 21:00i\n"
-"PO-Revision-Date: 2026-12-15 11:54+0000\n"
+"PO-Revision-Date: 2026-12-16 12:49+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-vice_x128/es_es/>\n"
 "Language: es_es\n"
@@ -309,7 +309,7 @@ msgstr "El C64 tiene el '6581' y el C64C tiene el '8580'."
 
 msgctxt "#30180"
 msgid "Default"
-msgstr "Por defecto"
+msgstr "Predeterminado"
 
 msgctxt "#30181"
 msgid "8580 ReSID + digi boost"
@@ -1201,11 +1201,11 @@ msgstr "24-bit (XRGB8888)"
 
 msgctxt "#30399"
 msgid "Media"
-msgstr "Medios"
+msgstr "Contenido"
 
 msgctxt "#30400"
 msgid "Configure media options."
-msgstr "Configura las opciones de medios."
+msgstr "Configura las opciones de contenido."
 
 msgctxt "#30401"
 msgid ""
@@ -1225,7 +1225,7 @@ msgstr "Solo disco"
 
 msgctxt "#30404"
 msgid "Disk only (Ignore audio)"
-msgstr "Solo disco (ignorar audio)"
+msgstr "Solo disco (Ignorar audio)"
 
 msgctxt "#30405"
 msgid "Tape only"
@@ -1233,7 +1233,7 @@ msgstr "Solo cinta"
 
 msgctxt "#30406"
 msgid "Tape only (Ignore audio)"
-msgstr "Solo cinta (ignorar audio)"
+msgstr "Solo cinta (Ignorar audio)"
 
 msgctxt "#30407"
 msgid "Warp mode speedup by changing SID engine to 'FastSID' while warping. Affects audio detection during warp."
@@ -1241,7 +1241,7 @@ msgstr "Acelera el modo warp cambiando el motor SID a 'FastSID' mientras está a
 
 msgctxt "#30408"
 msgid "'ON' always runs content, 'OFF' runs only PRG/CRT, 'Warp' turns warp mode on during autostart loading."
-msgstr "'Activado' siempre ejecuta el contenido, 'Desactivado' solo ejecuta PRG/CRT y 'Warp' activa el modo warp durante la carga del inicio automático."
+msgstr "'ENCENDIDO' siempre ejecuta el contenido, 'APAGADO' solo ejecuta PRG/CRT y 'Warp' activa el modo warp durante la carga del inicio automático."
 
 msgctxt "#30409"
 msgid "Warp"
@@ -1329,7 +1329,7 @@ msgstr "Configura las opciones de entrada."
 
 msgctxt "#30427"
 msgid "Override analog stick remappings when non-joysticks are used. 'OFF' controls mouse/paddles with both analogs when remappings are empty."
-msgstr "Anula las reasignaciones de la palanca analógica cuando se usan dispositivos que no son joysticks. 'Desactivado' controla el ratón/paddles con ambos analógicos cuando las reasignaciones están vacías."
+msgstr "Anula las reasignaciones de la palanca analógica cuando se usan dispositivos que no son joysticks. 'APAGADO' controla el ratón/paddles con ambos analógicos cuando las reasignaciones están vacías."
 
 msgctxt "#30428"
 msgid "Left Analog"
@@ -1472,7 +1472,7 @@ msgid ""
 "'ON' passes all physical keyboard events to the core. 'OFF' prevents RetroPad keys from generating keyboard events.\n"
 "NOTE: This is a legacy option for old frontends that do not block keyboard events when using RetroPad, so it does nothing with current RetroArch."
 msgstr ""
-"'Activado' envía todos los eventos del teclado físico al núcleo. 'Desactivado' impide que las teclas del RetroPad generen eventos de teclado.\n"
+"'ENCENDIDO' envía todos los eventos del teclado físico al núcleo. 'APAGADO' impide que las teclas del RetroPad generen eventos de teclado.\n"
 "NOTA: Es una opción heredada para frontends antiguos que no bloquean los eventos de teclado al usar el RetroPad, por lo que no tiene efecto con la versión actual de RetroArch."
 
 msgctxt "#30463"
@@ -2225,7 +2225,7 @@ msgstr "Configura las opciones de mapeado del RetroPad."
 
 msgctxt "#30643"
 msgid "Unmapped defaults to joystick up."
-msgstr "Si no se asigna, se usa joystick arriba por defecto."
+msgstr "Si no se asigna, se usa joystick arriba de forma predeterminada."
 
 msgctxt "#30644"
 msgid "Toggle Virtual Keyboard"
@@ -2301,22 +2301,22 @@ msgstr "Tecla Retroceso"
 
 msgctxt "#30662"
 msgid "Unmapped defaults to joystick down."
-msgstr "Si no se asigna, se usa joystick por defecto."
+msgstr "Si no se asigna, se usa joystick abajo de forma predeterminada."
 
 msgctxt "#30663"
 msgid "Unmapped defaults to joystick left."
-msgstr "Si no se asigna, se usa joystick izquierda por defecto."
+msgstr "Si no se asigna, se usa joystick izquierda de forma predeterminada."
 
 msgctxt "#30664"
 msgid "Unmapped defaults to joystick right."
-msgstr "Si no se asigna, se usa joystick derecha por defecto."
+msgstr "Si no se asigna, se usa joystick derecha de forma predeterminada."
 
 msgctxt "#30665"
 msgid ""
 "Unmapped defaults to fire button.\n"
 "VKBD: Press selected key."
 msgstr ""
-"Si no se asigna, se usa el botón de disparo por defecto.\n"
+"Si no se asigna, se usa el botón de disparo de forma predeterminada.\n"
 "VKBD: Pulsar la tecla seleccionada."
 
 msgctxt "#30666"
@@ -2324,7 +2324,7 @@ msgid ""
 "Unmapped defaults to 2nd fire button.\n"
 "VKBD: Toggle transparency. Remapping to non-keyboard keys overrides VKBD function!"
 msgstr ""
-"Si no se asigna, se usa el 2º botón de disparo por defecto.\n"
+"Si no se asigna, se usa el 2.º botón de disparo de forma predeterminada.\n"
 "VKBD: Alternar la transparencia. ¡Reasignarlo a teclas que no son de teclado anula la función del VKBD!"
 
 msgctxt "#30667"
@@ -2337,7 +2337,7 @@ msgstr "VKBD: Pulsar 'Space'. ¡Reasignarlo a teclas que no son de teclado anula
 
 msgctxt "#30669"
 msgid "VKBD comes up with RetroPad Select by default."
-msgstr "El VKBD aparece con RetroPad Select por defecto."
+msgstr "El VKBD aparece con RetroPad Select de forma predeterminada."
 
 msgctxt "#30670"
 msgid "VKBD: Press 'Return'. Remapping to non-keyboard keys overrides VKBD function!"
@@ -2353,7 +2353,7 @@ msgstr "Configura las opciones del OSD."
 
 msgctxt "#30673"
 msgid "The keyboard comes up with RetroPad Select by default."
-msgstr "El teclado aparece con RetroPad Select por defecto."
+msgstr "El teclado aparece con RetroPad Select de forma predeterminada."
 
 msgctxt "#30674"
 msgid "Automatic (shadow)"
